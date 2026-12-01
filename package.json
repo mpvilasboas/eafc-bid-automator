@@ -1,0 +1,16 @@
+{
+  "name": "fc27-autobidder",
+  "version": "1.0.0",
+  "description": "Extensão Chrome Manifest V3 para Mass Bidding no Web App do EA Sports FC 27",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "icons": "node scripts/generate-icons.js"
+  },
+  "keywords": [
+    "ea-fc-27",
+    "chrome-extension",
+    "manifest-v3",
+    "autobidder"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FC 27 Auto Bidder — Extensão Chrome para Mass Bidding</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <span class="pill">Manifest V3 • Open Source</span>
+      <h1>FC 27 Auto Bidder</h1>
+      <p class="lead">
+        Extensão leve para Google Chrome que automatiza lances em massa (Mass Bidding)
+        no Web App do EA Sports FC 27 com delays humanizados e proteção automática contra alertas.
+      </p>
+      <div class="cta-group">
+        <a href="./fc27-autobidder.zip" download="fc27-autobidder.zip" class="btn-primary">
+          Baixar Extensão (.zip)
+        </a>
+        <a href="#instalacao" class="btn-secondary">Como Instalar</a>
+      </div>
+    </header>
+
+    <section class="features">
+      <div class="card">
+        <h3>Delays Humanizados</h3>
+        <p>Configure intervalo mínimo e máximo em milissegundos para simular navegação natural.</p>
+      </div>
+      <div class="card">
+        <h3>Proteção por Alerta</h3>
+        <p>MutationObserver pausa imediatamente ao detectar Captcha, erro ou limite de requisições.</p>
+      </div>
+      <div class="card">
+        <h3>Controle de Lance Máximo</h3>
+        <p>Lê o valor do input antes de confirmar e ignora cartas onde você já tem o maior lance.</p>
+      </div>
+    </section>
+
+    <section id="instalacao" class="steps-section">
+      <h2>Como instalar no Google Chrome (Modo Desenvolvedor)</h2>
+      <ol class="steps">
+        <li>
+          <strong>Baixe e extraia o pacote:</strong> Clique em <em>Baixar Extensão (.zip)</em> acima
+          e extraia o conteúdo de <code>fc27-autobidder.zip</code> para uma pasta no seu computador.
+        </li>
+        <li>
+          <strong>Abra as Extensões do Chrome:</strong> Na barra de endereços, acesse
+          <code>chrome://extensions</code>.
+        </li>
+        <li>
+          <strong>Ative o Modo do Desenvolvedor:</strong> No canto superior direito, habilite a chave
+          <strong>Modo do desenvolvedor</strong>.
+        </li>
+        <li>
+          <strong>Carregue a extensão:</strong> Clique em <strong>Carregar sem compactação</strong>
+          (Load unpacked) e selecione a pasta extraída contendo o arquivo <code>manifest.json</code>.
+        </li>
+        <li>
+          <strong>Use no Web App:</strong> Acesse o Web App do EA FC 27 Ultimate Team, vá até o
+          Mercado de Transferências, faça sua busca e abra o popup da extensão para configurar e iniciar.
+        </li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      <p>Use com responsabilidade. Ajuste os delays e respeite os limites do Web App.</p>
+    </footer>
+  </main>
+</body>
+</html>
